@@ -2,6 +2,8 @@
 
 ## design-md-guide
 
+> 来源： https://github.com/VoltAgent/awesome-design-md
+
 完整的对话示例。
 
 ### 第一轮：启动设计
@@ -94,11 +96,15 @@ code复制
 
 ## 柴可夫斯基写作框架(短篇)
 
+> 来源：[How to Write Absurdly Well — Adrian Tchaikovsky](https://www.youtube.com/watch?v=LO0qHnhpkDs) 和 某乎短篇小说教程
+
 **name**: tchaikovsky-writing
 
 **description**: 融合柴可夫斯基世界观构建与短篇小说创作的写作框架。适用于创作科幻/奇幻小说、构建完整世界、设计人物弧光、撰写四段式故事（起承转合）、设计悬念冲突、现言故事创作、悬疑推理写作、脑洞故事构思，以及教学写作技巧。使用场景包括：从"如果-怎样"设定出发构建世界、角色从环境中涌现、设计既必然又惊喜的结局、短篇故事结构设计、人物立体化塑造、悬念冲突多层设置。
 
 ## 微信小程序开发
+
+> 这个就纯自己瞎琢磨的
 
 **name**: wechat-miniprogram
 
