@@ -1,0 +1,241 @@
+{
+  "fetched_at": "2026-04-16T15:18:31.589440",
+  "errors": [],
+  "sources": {
+    "github": 0,
+    "huggingface": 0,
+    "producthunt": 0,
+    "google_trends": 0,
+    "reddit": 0,
+    "hackernews": 20
+  },
+  "data": {
+    "github": [],
+    "huggingface": [],
+    "producthunt": [],
+    "google_trends": [],
+    "reddit": [],
+    "hackernews": [
+      {
+        "title": "Google broke its promise to me – now ICE has my data",
+        "url": "https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data",
+        "hn_url": "https://news.ycombinator.com/item?id=47782570",
+        "points": 1365,
+        "comments": 585,
+        "author": "Brajeshwar",
+        "time": "2026-04-15T17:44",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Live Nation illegally monopolized ticketing market, jury finds",
+        "url": "https://www.bloomberg.com/news/articles/2026-04-15/live-nation-illegally-monopolized-ticketing-market-jury-finds",
+        "hn_url": "https://news.ycombinator.com/item?id=47783713",
+        "points": 509,
+        "comments": 147,
+        "author": "Alex_Bond",
+        "time": "2026-04-15T19:06",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "The buns in McDonald's Japan's burger photos are all slightly askew",
+        "url": "https://www.mcdonalds.co.jp/en/menu/burger/",
+        "hn_url": "https://news.ycombinator.com/item?id=47785738",
+        "points": 372,
+        "comments": 187,
+        "author": "bckygldstn",
+        "time": "2026-04-15T21:48",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Cybersecurity looks like proof of work now",
+        "url": "https://www.dbreunig.com/2026/04/14/cybersecurity-is-proof-of-work-now.html",
+        "hn_url": "https://news.ycombinator.com/item?id=47769089",
+        "points": 365,
+        "comments": 129,
+        "author": "dbreunig",
+        "time": "2026-04-14T18:08",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Cal.com is going closed source",
+        "url": "https://cal.com/blog/cal-com-goes-closed-source-why",
+        "hn_url": "https://news.ycombinator.com/item?id=47780456",
+        "points": 283,
+        "comments": 202,
+        "author": "Benjamin_Dobell",
+        "time": "2026-04-15T15:26",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Stop Using Ollama",
+        "url": "https://sleepingrobots.com/dreams/stop-using-ollama/",
+        "hn_url": "https://news.ycombinator.com/item?id=47788385",
+        "points": 187,
+        "comments": 34,
+        "author": "Zetaphor",
+        "time": "2026-04-16T03:35",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "ChatGPT for Excel",
+        "url": "https://chatgpt.com/apps/spreadsheets/",
+        "hn_url": "https://news.ycombinator.com/item?id=47785397",
+        "points": 179,
+        "comments": 128,
+        "author": "armcat",
+        "time": "2026-04-15T21:21",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Darkbloom – Private inference on idle Macs",
+        "url": "https://darkbloom.dev",
+        "hn_url": "https://news.ycombinator.com/item?id=47788542",
+        "points": 153,
+        "comments": 75,
+        "author": "twapi",
+        "time": "2026-04-16T04:06",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "CRISPR takes important step toward silencing Down syndrome’s extra chromosome",
+        "url": "https://medicalxpress.com/news/2026-04-crispr-bold-silencing-syndrome-extra.html",
+        "hn_url": "https://news.ycombinator.com/item?id=47781286",
+        "points": 135,
+        "comments": 73,
+        "author": "amichail",
+        "time": "2026-04-15T16:19",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "US v. Heppner (S.D.N.Y. 2026) no attorney-client privilege for AI chats [pdf]",
+        "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/xmvjyjekkpr/Rakoff%20-%20order%20-%20AI.pdf",
+        "hn_url": "https://news.ycombinator.com/item?id=47778920",
+        "points": 121,
+        "comments": 94,
+        "author": "1vuio0pswjnm7",
+        "time": "2026-04-15T13:47",
+        "source": "Hacker News",
+        "section": "hn_top"
+      },
+      {
+        "title": "Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates",
+        "url": "https://news.ycombinator.com/item?id=37392676",
+        "hn_url": "https://news.ycombinator.com/item?id=37392676",
+        "points": 3387,
+        "comments": 925,
+        "author": "SimingtonFCC",
+        "time": "2023-09-05T15:07",
+        "source": "Hacker News",
+        "section": "hn_ask_hn"
+      },
+      {
+        "title": "Ask HN: I'm a software engineer going blind, how should I prepare?",
+        "url": "https://news.ycombinator.com/item?id=22918980",
+        "hn_url": "https://news.ycombinator.com/item?id=22918980",
+        "points": 3270,
+        "comments": 473,
+        "author": "zachrip",
+        "time": "2020-04-19T21:33",
+        "source": "Hacker News",
+        "section": "hn_ask_hn"
+      },
+      {
+        "title": "Ask HN: Am I the longest-serving programmer – 57 years and counting?",
+        "url": "https://news.ycombinator.com/item?id=23366546",
+        "hn_url": "https://news.ycombinator.com/item?id=23366546",
+        "points": 2634,
+        "comments": 531,
+        "author": "genedangelo",
+        "time": "2020-05-31T01:53",
+        "source": "Hacker News",
+        "section": "hn_ask_hn"
+      },
+      {
+        "title": "Ask HN: Is S3 down?",
+        "url": "https://news.ycombinator.com/item?id=13755673",
+        "hn_url": "https://news.ycombinator.com/item?id=13755673",
+        "points": 2589,
+        "comments": 1055,
+        "author": "iamdeedubs",
+        "time": "2017-02-28T17:45",
+        "source": "Hacker News",
+        "section": "hn_ask_hn"
+      },
+      {
+        "title": "Tell HN: Help restore the tax deduction for software dev in the US (Section 174)",
+        "url": "https://news.ycombinator.com/item?id=44226145",
+        "hn_url": "https://news.ycombinator.com/item?id=44226145",
+        "points": 2439,
+        "comments": 907,
+        "author": "dang",
+        "time": "2025-06-09T16:28",
+        "source": "Hacker News",
+        "section": "hn_ask_hn"
+      },
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "hn_url": "https://news.ycombinator.com/item?id=3742902",
+        "points": 3531,
+        "comments": 82,
+        "author": "olalonde",
+        "time": "2012-03-23T00:40",
+        "source": "Hacker News",
+        "section": "hn_show_hn"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "hn_url": "https://news.ycombinator.com/item?id=46205632",
+        "points": 3346,
+        "comments": 965,
+        "author": "keepamovin",
+        "time": "2025-12-09T15:00",
+        "source": "Hacker News",
+        "section": "hn_show_hn"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "hn_url": "https://news.ycombinator.com/item?id=42797260",
+        "points": 3237,
+        "comments": 323,
+        "author": "Hello9999901",
+        "time": "2025-01-22T20:41",
+        "source": "Hacker News",
+        "section": "hn_show_hn"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "hn_url": "https://news.ycombinator.com/item?id=41247023",
+        "points": 2741,
+        "comments": 514,
+        "author": "hadisafa",
+        "time": "2024-08-14T15:10",
+        "source": "Hacker News",
+        "section": "hn_show_hn"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "hn_url": "https://news.ycombinator.com/item?id=19393279",
+        "points": 2690,
+        "comments": 210,
+        "author": "pkiller",
+        "time": "2019-03-14T20:25",
+        "source": "Hacker News",
+        "section": "hn_show_hn"
+      }
+    ]
+  }
+}
